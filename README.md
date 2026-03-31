@@ -3,7 +3,7 @@
 A simple interactive quiz game built with **HTML, CSS, and JavaScript**.  
 Test your knowledge, track your score, and see your final results!
 
-LIVE URL: [HERE]()
+LIVE URL: [HERE](https://basel-elyamany.github.io/Quiz-game/)
 
 ---
 
